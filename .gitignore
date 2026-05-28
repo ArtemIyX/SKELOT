@@ -1,0 +1,39 @@
+# Binaries
+Binaries/
+Intermediate/
+Saved/
+
+# Build artifacts
+*.pdb
+*.exp
+*.lib
+*.dll
+*.exe
+
+# Generated files
+*.generated.h
+*.gen.cpp
+
+# IDE
+.vs/
+.vscode/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Rider
+.idea/
+*.DotSettings.user
+
+# UE derived data / shader cache
+DerivedDataCache/
+ShaderCache/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
